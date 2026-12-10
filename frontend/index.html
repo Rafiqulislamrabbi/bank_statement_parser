@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StatementIQ · Bank Statement Analysis & Income Tax Estimate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>
+        </span>
+        <div>
+          <div class="brand-name">StatementIQ</div>
+          <div class="brand-sub">Bank statement analysis &amp; Bangladesh income tax estimate</div>
+        </div>
+      </div>
+      <div class="api-box">
+        <span id="health" class="health" title="API status"></span>
+        <label for="apiUrl" class="sr">API URL</label>
+        <input id="apiUrl" type="url" spellcheck="false" placeholder="http://localhost:8000">
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Understand your money. Estimate your tax.</h1>
+      <p>Upload 3–4 bank statement PDFs. We consolidate every account, separate income from transfers and loans, and estimate your income tax under the Finance Act 2026.</p>
+    </section>
+
+    <section class="card upload" id="uploadCard">
+      <div class="upload-grid">
+        <div>
+          <div id="drop" class="drop" tabindex="0" role="button" aria-label="Choose bank statement PDFs">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7 9m5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+            <div class="drop-title">Drag &amp; drop PDF statements here</div>
+            <div class="drop-sub">or <u>browse files</u> · 3 to 4 PDFs</div>
+            <input id="fileInput" type="file" accept="application/pdf,.pdf" multiple hidden>
+          </div>
+          <ul id="fileList" class="files"></ul>
+        </div>
+
+        <div class="opts">
+          <div class="field">
+            <label for="category">Taxpayer category</label>
+            <select id="category">
+              <option value="GENERAL">General — ৳4,00,000 tax-free</option>
+              <option value="FEMALE">Female — ৳4,50,000 tax-free</option>
+              <option value="SENIOR_65_PLUS">Senior (65+) — ৳4,50,000 tax-free</option>
+              <option value="DISABLED">Person with disability — ৳5,25,000 tax-free</option>
+              <option value="FREEDOM_FIGHTER">Freedom fighter — ৳5,50,000 tax-free</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="deducted">Tax already deducted (৳)</label>
+            <input id="deducted" type="number" min="0" step="0.01" value="0">
+          </div>
+          <button id="analyze" class="btn primary" disabled>Analyze statements</button>
+          <button id="demo" class="btn ghost" type="button">Preview with sample data</button>
+          <p class="hint">Statements are sent to your own API for processing. Freelancing income is treated as tax-free.</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="error" class="alert" hidden role="alert"></div>
+
+    <section id="loading" class="card loading" hidden>
+      <div class="spinner" aria-hidden="true"></div>
+      <div>
+        <div class="loading-title">Analyzing your statements…</div>
+        <div id="loadingStep" class="loading-sub">Reading PDFs</div>
+      </div>
+      <button id="cancel" class="btn ghost small" type="button">Cancel</button>
+    </section>
+
+    <section id="results" hidden></section>
+  </main>
+
+  <footer class="wrap foot">
+    Estimates only — not tax advice. Verify against the current NBR Finance Act before filing.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
