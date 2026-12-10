@@ -97,6 +97,9 @@ def build_response(report: dict[str, Any], tax: dict[str, Any]) -> dict[str, Any
     estimated = tax.get("estimated_income_tax")
 
     return {
+        "total_income": total_income,
+        "total_taxable_income": taxable,
+        "total_tax_amount": round(_num(tax.get("net_tax_payable")), 2),
         "financial_overview": {
             "total_income": total_income,
             "total_expenses": total_expenses,

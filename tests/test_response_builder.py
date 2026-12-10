@@ -20,7 +20,7 @@ def test_response_shape_and_freelancing():
     }
     tax = calculate_income_tax(report)
     r = build_response(report, tax)
-    assert list(r) == ["financial_overview", "income_breakdown", "expense_breakdown",
+    assert list(r) == ["total_income", "total_taxable_income", "total_tax_amount", "financial_overview", "income_breakdown", "expense_breakdown",
                        "taxable_income_summary", "tax_calculation", "summary"]
     assert r["taxable_income_summary"]["business_income"] == {
         "gross_income": 100_000, "exempt_amount": 60_000, "taxable_amount": 40_000}

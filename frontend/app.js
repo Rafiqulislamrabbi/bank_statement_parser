@@ -20,7 +20,7 @@
   const humanStatus = (s) => ({ ESTIMATED: "Estimated", INSUFFICIENT_INFORMATION: "Insufficient information", PARTIAL_ESTIMATE: "Partial estimate" }[s] || s || "—");
 
   /* ---------- settings / health ---------- */
-  $("apiUrl").value = localStorage.getItem("apiUrl") || "http://localhost:8000";
+  $("apiUrl").value = localStorage.getItem("apiUrl") || "http://127.0.0.1:9001";
   async function checkHealth() {
     const dot = $("health");
     dot.className = "health";
@@ -160,6 +160,12 @@
         </div>
       </div>
 
+      <div class="kpis three">
+        <div class="card kpi" style="--c:var(--green)"><div class="label">Total income</div><div class="value">${money(d.total_income)}</div></div>
+        <div class="card kpi" style="--c:var(--brand)"><div class="label">Total taxable income</div><div class="value">${money(d.total_taxable_income)}</div></div>
+        <div class="card kpi" style="--c:var(--red)"><div class="label">Total tax amount</div><div class="value">${money(d.total_tax_amount)}</div></div>
+      </div>
+
       <div class="kpis">
         <div class="card kpi" style="--c:var(--green)"><div class="label">Total income</div><div class="value">${money(fo.total_income)}</div><div class="note">Excludes transfers &amp; loans</div></div>
         <div class="card kpi" style="--c:var(--red)"><div class="label">Total expenses</div><div class="value">${money(fo.total_expenses)}</div><div class="note">${esc(fo.total_transactions ?? 0)} transactions analysed</div></div>
@@ -230,6 +236,7 @@
   /* ---------- sample (for previewing the UI without the API) ---------- */
   const mk = (slab, lo, hi, rate, inc, tax) => ({ slab, minimum_income: lo, maximum_income: hi, tax_rate: rate, applicable_income: inc, tax_amount: tax });
   const SAMPLE = {
+    total_income: 313940, total_taxable_income: 219791.67, total_tax_amount: 0,
     financial_overview: { total_income: 313940, total_expenses: 195980, total_internal_transfers: 60000, net_cash_flow: 117960, total_transactions: 70 },
     income_breakdown: [
       { source: "Salary", amount: 157000 }, { source: "House Rent", amount: 73500 }, { source: "Business Income", amount: 82000 },
