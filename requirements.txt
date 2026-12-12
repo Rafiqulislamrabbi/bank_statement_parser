@@ -1,8 +1,0 @@
-fastapi==0.165.0
-uvicorn==0.54.0
-google-genai==3.6.1
-pydantic==2.14.4
-python-multipart==0.0.34
-
-# testing
-pytest==9.2.0

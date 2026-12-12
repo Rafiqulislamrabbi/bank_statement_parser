@@ -1,0 +1,142 @@
+{
+  "account_holder": {
+    "name": "Md. Rahim Ahmed",
+    "nid": "1987654321098",
+    "phone": "+8801712345678"
+  },
+  "bank_details": {
+    "bank_name": "City Bank PLC",
+    "branch": "Banani Branch",
+    "account_number": "300056789012",
+    "account_type": "Personal Savings",
+    "currency": "BDT"
+  },
+  "statement_period": {
+    "from": "2025-01-01",
+    "to": "2025-12-31"
+  },
+  "opening_balance": 500000,
+  "transactions": [
+    {
+      "transaction_id": "CITY001",
+      "date": "2025-02-15",
+      "description": "Internal Transfer Received from BRAC Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "CREDIT",
+      "amount": 40000,
+      "transfer_reference": "INT004",
+      "balance": 540000
+    },
+    {
+      "transaction_id": "CITY002",
+      "date": "2025-03-10",
+      "description": "Internal Transfer Received from Dutch-Bangla Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "CREDIT",
+      "amount": 75000,
+      "transfer_reference": "INT002",
+      "balance": 615000
+    },
+    {
+      "transaction_id": "CITY003",
+      "date": "2025-03-15",
+      "description": "Online Shopping - Daraz",
+      "category": "ONLINE_SHOPPING",
+      "type": "DEBIT",
+      "amount": 15000,
+      "balance": 600000
+    },
+    {
+      "transaction_id": "CITY004",
+      "date": "2025-04-10",
+      "description": "Life Insurance Premium",
+      "category": "INSURANCE",
+      "type": "DEBIT",
+      "amount": 10000,
+      "balance": 590000
+    },
+    {
+      "transaction_id": "CITY005",
+      "date": "2025-05-05",
+      "description": "Fixed Deposit Interest",
+      "category": "INTEREST_INCOME",
+      "type": "CREDIT",
+      "amount": 4500,
+      "balance": 594500
+    },
+    {
+      "transaction_id": "CITY006",
+      "date": "2025-06-15",
+      "description": "Family Medical Expenses",
+      "category": "MEDICAL_EXPENSE",
+      "type": "DEBIT",
+      "amount": 18000,
+      "balance": 576500
+    },
+    {
+      "transaction_id": "CITY007",
+      "date": "2025-07-15",
+      "description": "Netflix and Other Subscriptions",
+      "category": "SUBSCRIPTION",
+      "type": "DEBIT",
+      "amount": 3500,
+      "balance": 573000
+    },
+    {
+      "transaction_id": "CITY008",
+      "date": "2025-08-10",
+      "description": "Internal Transfer Received from Dutch-Bangla Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "CREDIT",
+      "amount": 75000,
+      "transfer_reference": "INT005",
+      "balance": 648000
+    },
+    {
+      "transaction_id": "CITY009",
+      "date": "2025-08-15",
+      "description": "Hotel and Travel Expenses",
+      "category": "TRAVEL",
+      "type": "DEBIT",
+      "amount": 35000,
+      "balance": 613000
+    },
+    {
+      "transaction_id": "CITY010",
+      "date": "2025-09-15",
+      "description": "Car Maintenance",
+      "category": "VEHICLE_EXPENSE",
+      "type": "DEBIT",
+      "amount": 12000,
+      "balance": 601000
+    },
+    {
+      "transaction_id": "CITY011",
+      "date": "2025-10-05",
+      "description": "Bank Deposit Interest",
+      "category": "INTEREST_INCOME",
+      "type": "CREDIT",
+      "amount": 5200,
+      "balance": 606200
+    },
+    {
+      "transaction_id": "CITY012",
+      "date": "2025-11-15",
+      "description": "Credit Card Payment",
+      "category": "CREDIT_CARD_PAYMENT",
+      "type": "DEBIT",
+      "amount": 25000,
+      "balance": 581200
+    },
+    {
+      "transaction_id": "CITY013",
+      "date": "2025-12-15",
+      "description": "Year End Shopping",
+      "category": "SHOPPING",
+      "type": "DEBIT",
+      "amount": 30000,
+      "balance": 551200
+    }
+  ],
+  "closing_balance": 551200
+}

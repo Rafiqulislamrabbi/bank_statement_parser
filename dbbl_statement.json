@@ -1,0 +1,196 @@
+{
+  "account_holder": {
+    "name": "Md. Rahim Ahmed",
+    "nid": "1987654321098",
+    "phone": "+8801712345678"
+  },
+  "bank_details": {
+    "bank_name": "Dutch-Bangla Bank PLC",
+    "branch": "Dhanmondi Branch",
+    "account_number": "100023456789",
+    "account_type": "Savings Account",
+    "currency": "BDT"
+  },
+  "statement_period": {
+    "from": "2025-01-01",
+    "to": "2025-12-31"
+  },
+  "opening_balance": 350000,
+  "transactions": [
+    {
+      "transaction_id": "DBBL001",
+      "date": "2025-01-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 150000,
+      "balance": 500000
+    },
+    {
+      "transaction_id": "DBBL002",
+      "date": "2025-01-10",
+      "description": "Transfer to BRAC Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "DEBIT",
+      "amount": 50000,
+      "transfer_reference": "INT001",
+      "balance": 450000
+    },
+    {
+      "transaction_id": "DBBL003",
+      "date": "2025-01-12",
+      "description": "House Rent",
+      "category": "RENT",
+      "type": "DEBIT",
+      "amount": 30000,
+      "balance": 420000
+    },
+    {
+      "transaction_id": "DBBL004",
+      "date": "2025-02-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 150000,
+      "balance": 570000
+    },
+    {
+      "transaction_id": "DBBL005",
+      "date": "2025-02-15",
+      "description": "Shopping - Bashundhara City",
+      "category": "SHOPPING",
+      "type": "DEBIT",
+      "amount": 15000,
+      "balance": 555000
+    },
+    {
+      "transaction_id": "DBBL006",
+      "date": "2025-03-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 150000,
+      "balance": 705000
+    },
+    {
+      "transaction_id": "DBBL007",
+      "date": "2025-03-10",
+      "description": "Transfer to City Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "DEBIT",
+      "amount": 75000,
+      "transfer_reference": "INT002",
+      "balance": 630000
+    },
+    {
+      "transaction_id": "DBBL008",
+      "date": "2025-04-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 150000,
+      "balance": 780000
+    },
+    {
+      "transaction_id": "DBBL009",
+      "date": "2025-04-15",
+      "description": "Electricity and Gas Bill",
+      "category": "UTILITY",
+      "type": "DEBIT",
+      "amount": 5500,
+      "balance": 774500
+    },
+    {
+      "transaction_id": "DBBL010",
+      "date": "2025-05-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 150000,
+      "balance": 924500
+    },
+    {
+      "transaction_id": "DBBL011",
+      "date": "2025-05-15",
+      "description": "ATM Cash Withdrawal",
+      "category": "CASH_WITHDRAWAL",
+      "type": "DEBIT",
+      "amount": 20000,
+      "balance": 904500
+    },
+    {
+      "transaction_id": "DBBL012",
+      "date": "2025-06-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 150000,
+      "balance": 1054500
+    },
+    {
+      "transaction_id": "DBBL013",
+      "date": "2025-07-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 165000,
+      "balance": 1209500
+    },
+    {
+      "transaction_id": "DBBL014",
+      "date": "2025-07-10",
+      "description": "Transfer to BRAC Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "DEBIT",
+      "amount": 60000,
+      "transfer_reference": "INT003",
+      "balance": 1149500
+    },
+    {
+      "transaction_id": "DBBL015",
+      "date": "2025-08-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 165000,
+      "balance": 1314500
+    },
+    {
+      "transaction_id": "DBBL016",
+      "date": "2025-09-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 165000,
+      "balance": 1479500
+    },
+    {
+      "transaction_id": "DBBL017",
+      "date": "2025-10-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 165000,
+      "balance": 1644500
+    },
+    {
+      "transaction_id": "DBBL018",
+      "date": "2025-11-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 165000,
+      "balance": 1809500
+    },
+    {
+      "transaction_id": "DBBL019",
+      "date": "2025-12-05",
+      "description": "Monthly Salary - ABC Technologies Ltd",
+      "category": "SALARY_INCOME",
+      "type": "CREDIT",
+      "amount": 165000,
+      "balance": 1974500
+    }
+  ],
+  "closing_balance": 1974500
+}

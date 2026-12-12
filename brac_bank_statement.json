@@ -1,0 +1,178 @@
+{
+  "account_holder": {
+    "name": "Md. Rahim Ahmed",
+    "nid": "1987654321098",
+    "phone": "+8801712345678"
+  },
+  "bank_details": {
+    "bank_name": "BRAC Bank PLC",
+    "branch": "Gulshan Branch",
+    "account_number": "200045678901",
+    "account_type": "Business Current Account",
+    "currency": "BDT"
+  },
+  "statement_period": {
+    "from": "2025-01-01",
+    "to": "2025-12-31"
+  },
+  "opening_balance": 200000,
+  "transactions": [
+    {
+      "transaction_id": "BRAC001",
+      "date": "2025-01-10",
+      "description": "Internal Transfer Received from Dutch-Bangla Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "CREDIT",
+      "amount": 50000,
+      "transfer_reference": "INT001",
+      "balance": 250000
+    },
+    {
+      "transaction_id": "BRAC002",
+      "date": "2025-01-15",
+      "description": "Business Payment - XYZ Trading Ltd",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 180000,
+      "balance": 430000
+    },
+    {
+      "transaction_id": "BRAC003",
+      "date": "2025-01-20",
+      "description": "Office Rent",
+      "category": "BUSINESS_EXPENSE",
+      "type": "DEBIT",
+      "amount": 25000,
+      "balance": 405000
+    },
+    {
+      "transaction_id": "BRAC004",
+      "date": "2025-02-10",
+      "description": "Software Development Project Payment",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 250000,
+      "balance": 655000
+    },
+    {
+      "transaction_id": "BRAC005",
+      "date": "2025-02-15",
+      "description": "Transfer to City Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "DEBIT",
+      "amount": 40000,
+      "transfer_reference": "INT004",
+      "balance": 615000
+    },
+    {
+      "transaction_id": "BRAC006",
+      "date": "2025-03-12",
+      "description": "Business Payment - ABC Corporation",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 320000,
+      "balance": 935000
+    },
+    {
+      "transaction_id": "BRAC007",
+      "date": "2025-03-20",
+      "description": "Office Staff Salary",
+      "category": "BUSINESS_EXPENSE",
+      "type": "DEBIT",
+      "amount": 90000,
+      "balance": 845000
+    },
+    {
+      "transaction_id": "BRAC008",
+      "date": "2025-04-15",
+      "description": "Business Payment - Digital Marketing Client",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 210000,
+      "balance": 1055000
+    },
+    {
+      "transaction_id": "BRAC009",
+      "date": "2025-05-10",
+      "description": "Business Payment - XYZ Trading Ltd",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 350000,
+      "balance": 1405000
+    },
+    {
+      "transaction_id": "BRAC010",
+      "date": "2025-06-10",
+      "description": "Business Payment - Global IT Solutions",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 420000,
+      "balance": 1825000
+    },
+    {
+      "transaction_id": "BRAC011",
+      "date": "2025-07-10",
+      "description": "Internal Transfer Received from Dutch-Bangla Bank",
+      "category": "INTERNAL_TRANSFER",
+      "type": "CREDIT",
+      "amount": 60000,
+      "transfer_reference": "INT003",
+      "balance": 1885000
+    },
+    {
+      "transaction_id": "BRAC012",
+      "date": "2025-07-15",
+      "description": "Business Payment - ABC Corporation",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 275000,
+      "balance": 2160000
+    },
+    {
+      "transaction_id": "BRAC013",
+      "date": "2025-08-15",
+      "description": "Business Payment - Software Consultancy",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 390000,
+      "balance": 2550000
+    },
+    {
+      "transaction_id": "BRAC014",
+      "date": "2025-09-15",
+      "description": "Office Equipment Purchase",
+      "category": "BUSINESS_EXPENSE",
+      "type": "DEBIT",
+      "amount": 120000,
+      "balance": 2430000
+    },
+    {
+      "transaction_id": "BRAC015",
+      "date": "2025-10-15",
+      "description": "Business Payment - XYZ Trading Ltd",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 450000,
+      "balance": 2880000
+    },
+    {
+      "transaction_id": "BRAC016",
+      "date": "2025-11-15",
+      "description": "Business Payment - Global IT Solutions",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 520000,
+      "balance": 3400000
+    },
+    {
+      "transaction_id": "BRAC017",
+      "date": "2025-12-15",
+      "description": "Business Payment - ABC Corporation",
+      "category": "BUSINESS_INCOME",
+      "type": "CREDIT",
+      "amount": 480000,
+      "balance": 3880000
+    }
+  ],
+  "closing_balance": 3880000
+}
